@@ -128,6 +128,9 @@ func handleMetrics(ctx context.Context, addr string, registry prometheus.Registe
 	}
 
 	router := http.NewServeMux()
+	router.HandleFunc("GET /healthz", func(w http.ResponseWriter, _ *http.Request) {
+		w.WriteHeader(http.StatusOK)
+	})
 	router.Handle("/metrics", promhttp.InstrumentMetricHandler(
 		prometheus.DefaultRegisterer,
 		promhttp.HandlerFor(prometheus.DefaultGatherer, promhttp.HandlerOpts{
