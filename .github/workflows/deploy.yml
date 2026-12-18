@@ -46,7 +46,7 @@ jobs:
         with:
           fetch-depth: 1
           persist-credentials: false
-      - uses: grafana/shared-workflows/actions/docker-build-push-image@317d86931c8deacf670ceed195a81acebce14033 # docker-build-push-image/v1.0
+      - uses: grafana/shared-workflows/actions/docker-build-push-image@f323182a45c84abc216b7dd8f304bfa2d2a90c96 # docker-build-push-image/v1.1
         id: push
         with:
           registries: gar
