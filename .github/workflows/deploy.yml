@@ -71,7 +71,7 @@ jobs:
     needs: [version, push-docker]
     steps:
       - name: Trigger CD workflow
-        uses: grafana/shared-workflows/actions/trigger-argo-workflow@6a943082408bb241a26b14661e446220c3e62b16 # main
+        uses: grafana/shared-workflows/actions/trigger-argo-workflow@ea274225595a45d77c612cde79349275234e7a6e # main
         with:
           instance: ops
           namespace: hosted-grafana-cd
